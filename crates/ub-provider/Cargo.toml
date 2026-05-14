@@ -1,0 +1,28 @@
+[package]
+name = "ub-provider"
+version = "0.1.0"
+edition = "2021"
+description = "UB Network Provider — Share CPU, GPU, and storage to earn UBR tokens"
+authors = ["Unblock Research Alliance"]
+
+[[bin]]
+name = "ub-provider"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { workspace = true }
+clap = { workspace = true }
+serde = { workspace = true }
+serde_json = "1"
+reqwest = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+blake3 = { workspace = true }
+rand = { workspace = true }
+toml_crate = { workspace = true }
+depin-types = { path = "../depin-types" }
+depin-compute = { path = "../depin-compute" }
+depin-storage = { path = "../depin-storage" }
+dirs = "5"

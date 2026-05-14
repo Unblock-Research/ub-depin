@@ -1,0 +1,26 @@
+[package]
+name = "depin-storage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { workspace = true }
+reqwest = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = "1"
+blake3 = { workspace = true }
+rand = { workspace = true }
+hex = { workspace = true }
+
+# Erasure coding
+reed-solomon-erasure = "6"
+
+# Encryption (AES-256-GCM for data-at-rest)
+aes-gcm = "0.10"
+
+# IPFS HTTP API
+depin-types = { path = "../depin-types" }
+dirs = { workspace = true }

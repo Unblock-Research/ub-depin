@@ -1,0 +1,19 @@
+[package]
+name = "depin-node"
+version = "0.1.0"
+edition = "2021"
+[[bin]]
+name = "depin-node"
+path = "src/main.rs"
+[dependencies]
+tokio = { workspace = true }
+clap = { workspace = true }
+serde = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+uuid = { workspace = true }
+depin-types = { path = "../depin-types" }
+depin-compute = { path = "../depin-compute" }
+depin-storage = { path = "../depin-storage" }
+depin-network = { path = "../depin-network" }
